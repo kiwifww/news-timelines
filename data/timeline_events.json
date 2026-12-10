@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:33:35.306051+08:00",
+  "updatedAt": "2026-12-10T17:22:13.241818+08:00",
   "events": {
     "b7efc1a5": [
       {
@@ -117,7 +117,7 @@
     ],
     "40116b32": [
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -126,7 +126,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -135,7 +135,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -144,7 +144,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -155,7 +155,7 @@
     ],
     "8faf733b": [
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -164,7 +164,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -173,7 +173,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -182,7 +182,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -193,7 +193,7 @@
     ],
     "e4b588ed": [
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -202,7 +202,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -211,7 +211,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -220,7 +220,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -229,232 +229,232 @@
         "detail": "心血管病患者如何做好防护避免被新冠病毒感染。一旦感染应该注意什么，基础病病情加重怎么办，如何评估是否需要去医院……北京安贞医院常务副院长周玉杰来解答。"
       }
     ],
-    "fb1877e2": [
+    "09409a4b": [
       {
-        "time": "17:30",
-        "timeLabel": "昨日",
+        "time": "14:10",
+        "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work",
-        "detail": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文"
+        "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+        "detail": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文"
       },
       {
-        "time": "15:00",
-        "timeLabel": "昨日",
+        "time": "11:32",
+        "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-        "detail": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...查看全文"
+        "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+        "detail": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文"
       },
       {
-        "time": "10:41",
-        "timeLabel": "昨日",
+        "time": "08:15",
+        "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
-        "detail": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文"
-      },
-      {
-        "time": "08:30",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "派早报：Google 发布 Nano Banana 3、No",
-        "detail": "北京试点智驾专属车险，魅族发布魅蓝 30 等。查看全文"
-      }
-    ],
-    "72e5ca65": [
-      {
-        "time": "15:00",
-        "timeLabel": "昨日",
-        "type": "最新",
-        "typeColor": "#e84040",
-        "isLatest": true,
-        "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-        "detail": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...查看全文"
+        "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发",
+        "detail": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文"
       },
       {
         "time": "17:30",
         "timeLabel": "昨日",
-        "type": "进展",
-        "typeColor": "#f07030",
-        "isLatest": false,
-        "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work",
-        "detail": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文"
-      },
-      {
-        "time": "10:41",
-        "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
-        "detail": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文"
-      },
-      {
-        "time": "08:30",
-        "timeLabel": "昨日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "派早报：Google 发布 Nano Banana 3、No",
-        "detail": "北京试点智驾专属车险，魅族发布魅蓝 30 等。查看全文"
+        "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work",
+        "detail": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文"
       }
     ],
-    "2a784c79": [
+    "07b595e8": [
       {
-        "time": "10:41",
-        "timeLabel": "昨日",
+        "time": "11:32",
+        "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
-        "detail": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文"
+        "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+        "detail": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文"
+      },
+      {
+        "time": "14:10",
+        "timeLabel": "今日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+        "detail": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文"
+      },
+      {
+        "time": "08:15",
+        "timeLabel": "今日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发",
+        "detail": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文"
       },
       {
         "time": "17:30",
         "timeLabel": "昨日",
-        "type": "进展",
-        "typeColor": "#f07030",
+        "type": "背景",
+        "typeColor": "#8a8794",
         "isLatest": false,
         "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work",
         "detail": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文"
+      }
+    ],
+    "e7ed5e73": [
+      {
+        "time": "08:15",
+        "timeLabel": "今日",
+        "type": "最新",
+        "typeColor": "#e84040",
+        "isLatest": true,
+        "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发",
+        "detail": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文"
       },
       {
-        "time": "15:00",
+        "time": "14:10",
+        "timeLabel": "今日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+        "detail": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文"
+      },
+      {
+        "time": "11:32",
+        "timeLabel": "今日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+        "detail": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文"
+      },
+      {
+        "time": "17:30",
         "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-        "detail": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...查看全文"
-      },
-      {
-        "time": "08:30",
-        "timeLabel": "昨日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "派早报：Google 发布 Nano Banana 3、No",
-        "detail": "北京试点智驾专属车险，魅族发布魅蓝 30 等。查看全文"
+        "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work",
+        "detail": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文"
       }
     ],
-    "2752f4e0": [
+    "64704789": [
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "闻到这8种气味请立刻离开",
-        "detail": "闻到这8种气味请立刻离开"
+        "title": "华为星芒降价",
+        "detail": "华为星芒降价"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "钟鸿森 Faker",
-        "detail": "钟鸿森 Faker"
+        "title": "女子告男友强奸后复合遇害一审开庭",
+        "detail": "女子告男友强奸后复合遇害一审开庭"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "航展现场93岁老兵向运20b郑重敬礼",
-        "detail": "航展现场93岁老兵向运20b郑重敬礼"
+        "title": "AI赋能千行百业激活消费新动能",
+        "detail": "AI赋能千行百业激活消费新动能"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "小米18今日发布",
-        "detail": "小米18今日发布"
+        "title": "京东年度金榜",
+        "detail": "京东年度金榜"
       }
     ],
-    "6317268b": [
+    "5eeb70fe": [
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "钟鸿森 Faker",
-        "detail": "钟鸿森 Faker"
+        "title": "女子告男友强奸后复合遇害一审开庭",
+        "detail": "女子告男友强奸后复合遇害一审开庭"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "闻到这8种气味请立刻离开",
-        "detail": "闻到这8种气味请立刻离开"
+        "title": "华为星芒降价",
+        "detail": "华为星芒降价"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "航展现场93岁老兵向运20b郑重敬礼",
-        "detail": "航展现场93岁老兵向运20b郑重敬礼"
+        "title": "AI赋能千行百业激活消费新动能",
+        "detail": "AI赋能千行百业激活消费新动能"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "小米18今日发布",
-        "detail": "小米18今日发布"
+        "title": "京东年度金榜",
+        "detail": "京东年度金榜"
       }
     ],
-    "53d696ef": [
+    "a46ce0cc": [
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "航展现场93岁老兵向运20b郑重敬礼",
-        "detail": "航展现场93岁老兵向运20b郑重敬礼"
+        "title": "AI赋能千行百业激活消费新动能",
+        "detail": "AI赋能千行百业激活消费新动能"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "闻到这8种气味请立刻离开",
-        "detail": "闻到这8种气味请立刻离开"
+        "title": "华为星芒降价",
+        "detail": "华为星芒降价"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "钟鸿森 Faker",
-        "detail": "钟鸿森 Faker"
+        "title": "女子告男友强奸后复合遇害一审开庭",
+        "detail": "女子告男友强奸后复合遇害一审开庭"
       },
       {
-        "time": "04:33",
+        "time": "17:22",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "小米18今日发布",
-        "detail": "小米18今日发布"
+        "title": "京东年度金榜",
+        "detail": "京东年度金榜"
       }
     ]
   }
