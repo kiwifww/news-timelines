@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:58:08.505872+08:00",
+  "updatedAt": "2026-12-25T18:15:31.621383+08:00",
   "events": {
     "b7efc1a5": [
       {
@@ -117,7 +117,7 @@
     ],
     "40116b32": [
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -126,7 +126,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -135,7 +135,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -144,7 +144,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -155,7 +155,7 @@
     ],
     "8faf733b": [
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -164,7 +164,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -173,7 +173,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -182,7 +182,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -193,7 +193,7 @@
     ],
     "e4b588ed": [
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -202,7 +202,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -211,7 +211,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -220,13 +220,89 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "10:57",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
         "title": "心血管病患者一旦感染新冠病毒，居家应该注意什么，如何避免基础",
         "detail": "心血管病患者如何做好防护避免被新冠病毒感染。一旦感染应该注意什么，基础病病情加重怎么办，如何评估是否需要去医院……北京安贞医院常务副院长周玉杰来解答。"
+      }
+    ],
+    "8784c595": [
+      {
+        "time": "15:00",
+        "timeLabel": "今日",
+        "type": "最新",
+        "typeColor": "#e84040",
+        "isLatest": true,
+        "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+        "detail": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文"
+      },
+      {
+        "time": "10:24",
+        "timeLabel": "今日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "怀旧手记 | WorkPad 与 Handspring：此 ",
+        "detail": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文"
+      },
+      {
+        "time": "08:49",
+        "timeLabel": "今日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+        "detail": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文"
+      },
+      {
+        "time": "17:30",
+        "timeLabel": "昨日",
+        "type": "背景",
+        "typeColor": "#8a8794",
+        "isLatest": false,
+        "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+        "detail": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
+      }
+    ],
+    "02c0bad0": [
+      {
+        "time": "10:24",
+        "timeLabel": "今日",
+        "type": "最新",
+        "typeColor": "#e84040",
+        "isLatest": true,
+        "title": "怀旧手记 | WorkPad 与 Handspring：此 ",
+        "detail": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文"
+      },
+      {
+        "time": "15:00",
+        "timeLabel": "今日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+        "detail": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文"
+      },
+      {
+        "time": "08:49",
+        "timeLabel": "今日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+        "detail": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文"
+      },
+      {
+        "time": "17:30",
+        "timeLabel": "昨日",
+        "type": "背景",
+        "typeColor": "#8a8794",
+        "isLatest": false,
+        "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+        "detail": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
       }
     ],
     "d7065f7f": [
@@ -240,221 +316,145 @@
         "detail": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文"
       },
       {
-        "time": "17:30",
-        "timeLabel": "昨日",
-        "type": "进展",
-        "typeColor": "#f07030",
-        "isLatest": false,
-        "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-        "detail": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
-      },
-      {
         "time": "15:00",
-        "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-        "detail": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文"
-      },
-      {
-        "time": "11:08",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-        "detail": "祝你能找到内心当中的平和与安宁。查看全文"
-      }
-    ],
-    "d74efc5c": [
-      {
-        "time": "17:30",
-        "timeLabel": "昨日",
-        "type": "最新",
-        "typeColor": "#e84040",
-        "isLatest": true,
-        "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-        "detail": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
-      },
-      {
-        "time": "08:49",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-        "detail": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文"
+        "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+        "detail": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文"
       },
       {
-        "time": "15:00",
-        "timeLabel": "昨日",
+        "time": "10:24",
+        "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-        "detail": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文"
-      },
-      {
-        "time": "11:08",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-        "detail": "祝你能找到内心当中的平和与安宁。查看全文"
-      }
-    ],
-    "fbdde1f4": [
-      {
-        "time": "15:00",
-        "timeLabel": "昨日",
-        "type": "最新",
-        "typeColor": "#e84040",
-        "isLatest": true,
-        "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-        "detail": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文"
-      },
-      {
-        "time": "08:49",
-        "timeLabel": "今日",
-        "type": "进展",
-        "typeColor": "#f07030",
-        "isLatest": false,
-        "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-        "detail": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文"
+        "title": "怀旧手记 | WorkPad 与 Handspring：此 ",
+        "detail": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文"
       },
       {
         "time": "17:30",
         "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
+        "type": "背景",
+        "typeColor": "#8a8794",
         "isLatest": false,
         "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
         "detail": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
-      },
-      {
-        "time": "11:08",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-        "detail": "祝你能找到内心当中的平和与安宁。查看全文"
       }
     ],
-    "cfcc3161": [
+    "c85e9821": [
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "七旬老人贷款买880万保险无力续保",
-        "detail": "七旬老人贷款买880万保险无力续保"
+        "title": "后会友期 耍我",
+        "detail": "后会友期 耍我"
       },
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "1.5cm肺结节2年后确诊肺癌",
-        "detail": "1.5cm肺结节2年后确诊肺癌"
+        "title": "香港中文大学深圳经管学院发声",
+        "detail": "香港中文大学深圳经管学院发声"
       },
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "城市更新让老百姓住得更舒心",
-        "detail": "城市更新让老百姓住得更舒心"
+        "title": "三十项举措护航民营经济高质量发展",
+        "detail": "三十项举措护航民营经济高质量发展"
       },
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "王楚然把金晨拉到大家中间",
-        "detail": "王楚然把金晨拉到大家中间"
+        "title": "马天宇回应不和好",
+        "detail": "马天宇回应不和好"
       }
     ],
-    "ce416a83": [
+    "1debe7bf": [
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "1.5cm肺结节2年后确诊肺癌",
-        "detail": "1.5cm肺结节2年后确诊肺癌"
+        "title": "香港中文大学深圳经管学院发声",
+        "detail": "香港中文大学深圳经管学院发声"
       },
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "七旬老人贷款买880万保险无力续保",
-        "detail": "七旬老人贷款买880万保险无力续保"
+        "title": "后会友期 耍我",
+        "detail": "后会友期 耍我"
       },
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "城市更新让老百姓住得更舒心",
-        "detail": "城市更新让老百姓住得更舒心"
+        "title": "三十项举措护航民营经济高质量发展",
+        "detail": "三十项举措护航民营经济高质量发展"
       },
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "王楚然把金晨拉到大家中间",
-        "detail": "王楚然把金晨拉到大家中间"
+        "title": "马天宇回应不和好",
+        "detail": "马天宇回应不和好"
       }
     ],
-    "f32fb955": [
+    "337e355b": [
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "城市更新让老百姓住得更舒心",
-        "detail": "城市更新让老百姓住得更舒心"
+        "title": "三十项举措护航民营经济高质量发展",
+        "detail": "三十项举措护航民营经济高质量发展"
       },
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "七旬老人贷款买880万保险无力续保",
-        "detail": "七旬老人贷款买880万保险无力续保"
+        "title": "后会友期 耍我",
+        "detail": "后会友期 耍我"
       },
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "1.5cm肺结节2年后确诊肺癌",
-        "detail": "1.5cm肺结节2年后确诊肺癌"
+        "title": "香港中文大学深圳经管学院发声",
+        "detail": "香港中文大学深圳经管学院发声"
       },
       {
-        "time": "10:58",
+        "time": "18:15",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "王楚然把金晨拉到大家中间",
-        "detail": "王楚然把金晨拉到大家中间"
+        "title": "马天宇回应不和好",
+        "detail": "马天宇回应不和好"
       }
     ]
   }
