@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:42:50.193993+08:00",
+  "updatedAt": "2026-12-25T10:58:08.505872+08:00",
   "events": {
     "b7efc1a5": [
       {
@@ -117,7 +117,7 @@
     ],
     "40116b32": [
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -126,7 +126,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -135,7 +135,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -144,7 +144,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -155,7 +155,7 @@
     ],
     "8faf733b": [
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -164,7 +164,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -173,7 +173,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -182,7 +182,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -193,7 +193,7 @@
     ],
     "e4b588ed": [
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -202,7 +202,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -211,7 +211,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -220,13 +220,51 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "06:42",
+        "time": "10:57",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
         "title": "心血管病患者一旦感染新冠病毒，居家应该注意什么，如何避免基础",
         "detail": "心血管病患者如何做好防护避免被新冠病毒感染。一旦感染应该注意什么，基础病病情加重怎么办，如何评估是否需要去医院……北京安贞医院常务副院长周玉杰来解答。"
+      }
+    ],
+    "d7065f7f": [
+      {
+        "time": "08:49",
+        "timeLabel": "今日",
+        "type": "最新",
+        "typeColor": "#e84040",
+        "isLatest": true,
+        "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+        "detail": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文"
+      },
+      {
+        "time": "17:30",
+        "timeLabel": "昨日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+        "detail": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
+      },
+      {
+        "time": "15:00",
+        "timeLabel": "昨日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+        "detail": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文"
+      },
+      {
+        "time": "11:08",
+        "timeLabel": "昨日",
+        "type": "背景",
+        "typeColor": "#8a8794",
+        "isLatest": false,
+        "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+        "detail": "祝你能找到内心当中的平和与安宁。查看全文"
       }
     ],
     "d74efc5c": [
@@ -240,10 +278,19 @@
         "detail": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
       },
       {
-        "time": "15:00",
-        "timeLabel": "昨日",
+        "time": "08:49",
+        "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+        "detail": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文"
+      },
+      {
+        "time": "15:00",
+        "timeLabel": "昨日",
+        "type": "声明",
+        "typeColor": "#4080e0",
         "isLatest": false,
         "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
         "detail": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文"
@@ -251,20 +298,11 @@
       {
         "time": "11:08",
         "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-        "detail": "祝你能找到内心当中的平和与安宁。查看全文"
-      },
-      {
-        "time": "08:33",
-        "timeLabel": "昨日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GP",
-        "detail": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文"
+        "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+        "detail": "祝你能找到内心当中的平和与安宁。查看全文"
       }
     ],
     "fbdde1f4": [
@@ -278,10 +316,19 @@
         "detail": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文"
       },
       {
-        "time": "17:30",
-        "timeLabel": "昨日",
+        "time": "08:49",
+        "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+        "detail": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文"
+      },
+      {
+        "time": "17:30",
+        "timeLabel": "昨日",
+        "type": "声明",
+        "typeColor": "#4080e0",
         "isLatest": false,
         "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
         "detail": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
@@ -289,172 +336,125 @@
       {
         "time": "11:08",
         "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
+        "type": "背景",
+        "typeColor": "#8a8794",
         "isLatest": false,
         "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
         "detail": "祝你能找到内心当中的平和与安宁。查看全文"
-      },
-      {
-        "time": "08:33",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GP",
-        "detail": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文"
       }
     ],
-    "4ed0413c": [
+    "cfcc3161": [
       {
-        "time": "11:08",
-        "timeLabel": "昨日",
-        "type": "最新",
-        "typeColor": "#e84040",
-        "isLatest": true,
-        "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-        "detail": "祝你能找到内心当中的平和与安宁。查看全文"
-      },
-      {
-        "time": "17:30",
-        "timeLabel": "昨日",
-        "type": "进展",
-        "typeColor": "#f07030",
-        "isLatest": false,
-        "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-        "detail": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
-      },
-      {
-        "time": "15:00",
-        "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-        "detail": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文"
-      },
-      {
-        "time": "08:33",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GP",
-        "detail": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文"
-      }
-    ],
-    "faa0f5ca": [
-      {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "退休副总两次申请返岗被拒",
-        "detail": "退休副总两次申请返岗被拒"
+        "title": "七旬老人贷款买880万保险无力续保",
+        "detail": "七旬老人贷款买880万保险无力续保"
       },
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "卫健局介入15岁少年做CT摔落后身亡",
-        "detail": "卫健局介入15岁少年做CT摔落后身亡"
+        "title": "1.5cm肺结节2年后确诊肺癌",
+        "detail": "1.5cm肺结节2年后确诊肺癌"
       },
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "2026年这些纪录被刷新",
-        "detail": "2026年这些纪录被刷新"
+        "title": "城市更新让老百姓住得更舒心",
+        "detail": "城市更新让老百姓住得更舒心"
       },
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "我家门前贾鲁河",
-        "detail": "我家门前贾鲁河"
+        "title": "王楚然把金晨拉到大家中间",
+        "detail": "王楚然把金晨拉到大家中间"
       }
     ],
-    "4a430fd1": [
+    "ce416a83": [
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "卫健局介入15岁少年做CT摔落后身亡",
-        "detail": "卫健局介入15岁少年做CT摔落后身亡"
+        "title": "1.5cm肺结节2年后确诊肺癌",
+        "detail": "1.5cm肺结节2年后确诊肺癌"
       },
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "退休副总两次申请返岗被拒",
-        "detail": "退休副总两次申请返岗被拒"
+        "title": "七旬老人贷款买880万保险无力续保",
+        "detail": "七旬老人贷款买880万保险无力续保"
       },
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "2026年这些纪录被刷新",
-        "detail": "2026年这些纪录被刷新"
+        "title": "城市更新让老百姓住得更舒心",
+        "detail": "城市更新让老百姓住得更舒心"
       },
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "我家门前贾鲁河",
-        "detail": "我家门前贾鲁河"
+        "title": "王楚然把金晨拉到大家中间",
+        "detail": "王楚然把金晨拉到大家中间"
       }
     ],
-    "4d05e4b3": [
+    "f32fb955": [
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "2026年这些纪录被刷新",
-        "detail": "2026年这些纪录被刷新"
+        "title": "城市更新让老百姓住得更舒心",
+        "detail": "城市更新让老百姓住得更舒心"
       },
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "退休副总两次申请返岗被拒",
-        "detail": "退休副总两次申请返岗被拒"
+        "title": "七旬老人贷款买880万保险无力续保",
+        "detail": "七旬老人贷款买880万保险无力续保"
       },
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "卫健局介入15岁少年做CT摔落后身亡",
-        "detail": "卫健局介入15岁少年做CT摔落后身亡"
+        "title": "1.5cm肺结节2年后确诊肺癌",
+        "detail": "1.5cm肺结节2年后确诊肺癌"
       },
       {
-        "time": "06:42",
+        "time": "10:58",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "我家门前贾鲁河",
-        "detail": "我家门前贾鲁河"
+        "title": "王楚然把金晨拉到大家中间",
+        "detail": "王楚然把金晨拉到大家中间"
       }
     ]
   }
