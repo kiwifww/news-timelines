@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:55:33.031625+08:00",
+  "updatedAt": "2026-12-29T16:03:19.269560+08:00",
   "events": {
     "b7efc1a5": [
       {
@@ -117,7 +117,7 @@
     ],
     "40116b32": [
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -126,7 +126,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -135,7 +135,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -144,7 +144,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -155,7 +155,7 @@
     ],
     "8faf733b": [
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -164,7 +164,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -173,7 +173,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -182,7 +182,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -193,7 +193,7 @@
     ],
     "e4b588ed": [
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -202,7 +202,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -211,7 +211,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -220,7 +220,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -229,232 +229,232 @@
         "detail": "心血管病患者如何做好防护避免被新冠病毒感染。一旦感染应该注意什么，基础病病情加重怎么办，如何评估是否需要去医院……北京安贞医院常务副院长周玉杰来解答。"
       }
     ],
-    "65bcadd6": [
+    "22cd53cb": [
       {
-        "time": "18:03",
-        "timeLabel": "昨日",
+        "time": "14:23",
+        "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "派评 | 近期值得关注的 App",
-        "detail": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文"
+        "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+        "detail": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文"
       },
       {
-        "time": "14:14",
-        "timeLabel": "昨日",
+        "time": "10:39",
+        "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "教育的新目标，绝不是换套题来做",
-        "detail": "去感受另一种教育，去成就另一种人。查看全文"
+        "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶",
+        "detail": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文"
       },
       {
-        "time": "11:33",
-        "timeLabel": "昨日",
+        "time": "08:26",
+        "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "一日一技 | 用 BetterTouchTool 让双 Ma",
-        "detail": "突破通用控制限制，让三指手势也能传递。查看全文"
-      },
-      {
-        "time": "07:21",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-        "detail": "国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 "
-      }
-    ],
-    "8b86f893": [
-      {
-        "time": "14:14",
-        "timeLabel": "昨日",
-        "type": "最新",
-        "typeColor": "#e84040",
-        "isLatest": true,
-        "title": "教育的新目标，绝不是换套题来做",
-        "detail": "去感受另一种教育，去成就另一种人。查看全文"
+        "title": "派早报：Anthropic 被发现在 Claude 客户端中",
+        "detail": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文"
       },
       {
         "time": "18:03",
         "timeLabel": "昨日",
-        "type": "进展",
-        "typeColor": "#f07030",
-        "isLatest": false,
-        "title": "派评 | 近期值得关注的 App",
-        "detail": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文"
-      },
-      {
-        "time": "11:33",
-        "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "一日一技 | 用 BetterTouchTool 让双 Ma",
-        "detail": "突破通用控制限制，让三指手势也能传递。查看全文"
-      },
-      {
-        "time": "07:21",
-        "timeLabel": "昨日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-        "detail": "国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 "
+        "title": "派评 | 近期值得关注的 App",
+        "detail": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文"
       }
     ],
-    "63d66b51": [
+    "213782c4": [
       {
-        "time": "11:33",
-        "timeLabel": "昨日",
+        "time": "10:39",
+        "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "一日一技 | 用 BetterTouchTool 让双 Ma",
-        "detail": "突破通用控制限制，让三指手势也能传递。查看全文"
+        "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶",
+        "detail": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文"
+      },
+      {
+        "time": "14:23",
+        "timeLabel": "今日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+        "detail": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文"
+      },
+      {
+        "time": "08:26",
+        "timeLabel": "今日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "派早报：Anthropic 被发现在 Claude 客户端中",
+        "detail": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文"
       },
       {
         "time": "18:03",
         "timeLabel": "昨日",
-        "type": "进展",
-        "typeColor": "#f07030",
+        "type": "背景",
+        "typeColor": "#8a8794",
         "isLatest": false,
         "title": "派评 | 近期值得关注的 App",
         "detail": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文"
+      }
+    ],
+    "64ecd1e9": [
+      {
+        "time": "08:26",
+        "timeLabel": "今日",
+        "type": "最新",
+        "typeColor": "#e84040",
+        "isLatest": true,
+        "title": "派早报：Anthropic 被发现在 Claude 客户端中",
+        "detail": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文"
       },
       {
-        "time": "14:14",
+        "time": "14:23",
+        "timeLabel": "今日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+        "detail": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文"
+      },
+      {
+        "time": "10:39",
+        "timeLabel": "今日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶",
+        "detail": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文"
+      },
+      {
+        "time": "18:03",
         "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "教育的新目标，绝不是换套题来做",
-        "detail": "去感受另一种教育，去成就另一种人。查看全文"
-      },
-      {
-        "time": "07:21",
-        "timeLabel": "昨日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-        "detail": "国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 "
+        "title": "派评 | 近期值得关注的 App",
+        "detail": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文"
       }
     ],
-    "953c5a13": [
+    "371d832f": [
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "山姆499元羊毛大衣被抢断货",
-        "detail": "山姆499元羊毛大衣被抢断货"
+        "title": "鸿茅药酒案当事人谭秦东医生去世",
+        "detail": "鸿茅药酒案当事人谭秦东医生去世"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "普京确认俄导弹飞入芬兰",
-        "detail": "普京确认俄导弹飞入芬兰"
+        "title": "2027春晚分会场发布",
+        "detail": "2027春晚分会场发布"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "我国黑土地体检指标不断转优",
-        "detail": "我国黑土地体检指标不断转优"
+        "title": "多措并举做实民生保障",
+        "detail": "多措并举做实民生保障"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "李飞 马东",
-        "detail": "李飞 马东"
+        "title": "闫妮王安宇邀你新年康with me",
+        "detail": "闫妮王安宇邀你新年康with me"
       }
     ],
-    "9f2dd897": [
+    "aa6d4fa2": [
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "普京确认俄导弹飞入芬兰",
-        "detail": "普京确认俄导弹飞入芬兰"
+        "title": "2027春晚分会场发布",
+        "detail": "2027春晚分会场发布"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "山姆499元羊毛大衣被抢断货",
-        "detail": "山姆499元羊毛大衣被抢断货"
+        "title": "鸿茅药酒案当事人谭秦东医生去世",
+        "detail": "鸿茅药酒案当事人谭秦东医生去世"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "我国黑土地体检指标不断转优",
-        "detail": "我国黑土地体检指标不断转优"
+        "title": "多措并举做实民生保障",
+        "detail": "多措并举做实民生保障"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "李飞 马东",
-        "detail": "李飞 马东"
+        "title": "闫妮王安宇邀你新年康with me",
+        "detail": "闫妮王安宇邀你新年康with me"
       }
     ],
-    "d56bd8f3": [
+    "c1aa4b70": [
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "我国黑土地体检指标不断转优",
-        "detail": "我国黑土地体检指标不断转优"
+        "title": "多措并举做实民生保障",
+        "detail": "多措并举做实民生保障"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "山姆499元羊毛大衣被抢断货",
-        "detail": "山姆499元羊毛大衣被抢断货"
+        "title": "鸿茅药酒案当事人谭秦东医生去世",
+        "detail": "鸿茅药酒案当事人谭秦东医生去世"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "普京确认俄导弹飞入芬兰",
-        "detail": "普京确认俄导弹飞入芬兰"
+        "title": "2027春晚分会场发布",
+        "detail": "2027春晚分会场发布"
       },
       {
-        "time": "08:55",
+        "time": "16:03",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "李飞 马东",
-        "detail": "李飞 马东"
+        "title": "闫妮王安宇邀你新年康with me",
+        "detail": "闫妮王安宇邀你新年康with me"
       }
     ]
   }
