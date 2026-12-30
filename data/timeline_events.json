@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:24:19.369184+08:00",
+  "updatedAt": "2026-12-30T13:57:37.623583+08:00",
   "events": {
     "b7efc1a5": [
       {
@@ -117,7 +117,7 @@
     ],
     "40116b32": [
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -126,7 +126,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -135,7 +135,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -144,7 +144,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -155,7 +155,7 @@
     ],
     "8faf733b": [
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -164,7 +164,7 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -173,7 +173,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -182,7 +182,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
@@ -193,7 +193,7 @@
     ],
     "e4b588ed": [
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
@@ -202,7 +202,7 @@
         "detail": "为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
@@ -211,7 +211,7 @@
         "detail": "新时代的中国，日新月异。"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
@@ -220,13 +220,89 @@
         "detail": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
         "title": "心血管病患者一旦感染新冠病毒，居家应该注意什么，如何避免基础",
         "detail": "心血管病患者如何做好防护避免被新冠病毒感染。一旦感染应该注意什么，基础病病情加重怎么办，如何评估是否需要去医院……北京安贞医院常务副院长周玉杰来解答。"
+      }
+    ],
+    "cc1cedcd": [
+      {
+        "time": "10:13",
+        "timeLabel": "今日",
+        "type": "最新",
+        "typeColor": "#e84040",
+        "isLatest": true,
+        "title": "App+1 | TypingVE：用 Vim 或 Emacs",
+        "detail": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文"
+      },
+      {
+        "time": "07:54",
+        "timeLabel": "今日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、20",
+        "detail": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文"
+      },
+      {
+        "time": "17:03",
+        "timeLabel": "昨日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Ap",
+        "detail": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文"
+      },
+      {
+        "time": "14:23",
+        "timeLabel": "昨日",
+        "type": "背景",
+        "typeColor": "#8a8794",
+        "isLatest": false,
+        "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+        "detail": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文"
+      }
+    ],
+    "dcbbe71b": [
+      {
+        "time": "07:54",
+        "timeLabel": "今日",
+        "type": "最新",
+        "typeColor": "#e84040",
+        "isLatest": true,
+        "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、20",
+        "detail": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文"
+      },
+      {
+        "time": "10:13",
+        "timeLabel": "今日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "App+1 | TypingVE：用 Vim 或 Emacs",
+        "detail": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文"
+      },
+      {
+        "time": "17:03",
+        "timeLabel": "昨日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Ap",
+        "detail": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文"
+      },
+      {
+        "time": "14:23",
+        "timeLabel": "昨日",
+        "type": "背景",
+        "typeColor": "#8a8794",
+        "isLatest": false,
+        "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+        "detail": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文"
       }
     ],
     "04186b6b": [
@@ -237,224 +313,148 @@
         "typeColor": "#e84040",
         "isLatest": true,
         "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Ap",
-        "detail": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon"
+        "detail": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文"
+      },
+      {
+        "time": "10:13",
+        "timeLabel": "今日",
+        "type": "进展",
+        "typeColor": "#f07030",
+        "isLatest": false,
+        "title": "App+1 | TypingVE：用 Vim 或 Emacs",
+        "detail": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文"
+      },
+      {
+        "time": "07:54",
+        "timeLabel": "今日",
+        "type": "声明",
+        "typeColor": "#4080e0",
+        "isLatest": false,
+        "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、20",
+        "detail": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文"
       },
       {
         "time": "14:23",
         "timeLabel": "昨日",
-        "type": "进展",
-        "typeColor": "#f07030",
+        "type": "背景",
+        "typeColor": "#8a8794",
         "isLatest": false,
         "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
         "detail": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文"
-      },
-      {
-        "time": "10:39",
-        "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶",
-        "detail": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文"
-      },
-      {
-        "time": "08:26",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "派早报：Anthropic 被发现在 Claude 客户端中",
-        "detail": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文"
       }
     ],
-    "22cd53cb": [
+    "890bae1d": [
       {
-        "time": "14:23",
-        "timeLabel": "昨日",
-        "type": "最新",
-        "typeColor": "#e84040",
-        "isLatest": true,
-        "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-        "detail": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文"
-      },
-      {
-        "time": "17:03",
-        "timeLabel": "昨日",
-        "type": "进展",
-        "typeColor": "#f07030",
-        "isLatest": false,
-        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Ap",
-        "detail": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon"
-      },
-      {
-        "time": "10:39",
-        "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶",
-        "detail": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文"
-      },
-      {
-        "time": "08:26",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "派早报：Anthropic 被发现在 Claude 客户端中",
-        "detail": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文"
-      }
-    ],
-    "213782c4": [
-      {
-        "time": "10:39",
-        "timeLabel": "昨日",
-        "type": "最新",
-        "typeColor": "#e84040",
-        "isLatest": true,
-        "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶",
-        "detail": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文"
-      },
-      {
-        "time": "17:03",
-        "timeLabel": "昨日",
-        "type": "进展",
-        "typeColor": "#f07030",
-        "isLatest": false,
-        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Ap",
-        "detail": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon"
-      },
-      {
-        "time": "14:23",
-        "timeLabel": "昨日",
-        "type": "声明",
-        "typeColor": "#4080e0",
-        "isLatest": false,
-        "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-        "detail": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文"
-      },
-      {
-        "time": "08:26",
-        "timeLabel": "昨日",
-        "type": "背景",
-        "typeColor": "#8a8794",
-        "isLatest": false,
-        "title": "派早报：Anthropic 被发现在 Claude 客户端中",
-        "detail": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文"
-      }
-    ],
-    "d9963be8": [
-      {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "浓眉勇士",
-        "detail": "浓眉勇士"
+        "title": "中美日韩APP下载量排名变化",
+        "detail": "中美日韩APP下载量排名变化"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "内娱拍不出的上位感AI短剧给了",
-        "detail": "内娱拍不出的上位感AI短剧给了"
+        "title": "你能接受参加火锅婚宴吗",
+        "detail": "你能接受参加火锅婚宴吗"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "一组数据感知中国经济发展活力",
-        "detail": "一组数据感知中国经济发展活力"
+        "title": "惠民红利激活年末消费市场",
+        "detail": "惠民红利激活年末消费市场"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "谭秦东曾说当年是被校友举报",
-        "detail": "谭秦东曾说当年是被校友举报"
+        "title": "多国提醒民众备现金",
+        "detail": "多国提醒民众备现金"
       }
     ],
-    "764bf710": [
+    "224a638a": [
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "内娱拍不出的上位感AI短剧给了",
-        "detail": "内娱拍不出的上位感AI短剧给了"
+        "title": "你能接受参加火锅婚宴吗",
+        "detail": "你能接受参加火锅婚宴吗"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "浓眉勇士",
-        "detail": "浓眉勇士"
+        "title": "中美日韩APP下载量排名变化",
+        "detail": "中美日韩APP下载量排名变化"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "一组数据感知中国经济发展活力",
-        "detail": "一组数据感知中国经济发展活力"
+        "title": "惠民红利激活年末消费市场",
+        "detail": "惠民红利激活年末消费市场"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "谭秦东曾说当年是被校友举报",
-        "detail": "谭秦东曾说当年是被校友举报"
+        "title": "多国提醒民众备现金",
+        "detail": "多国提醒民众备现金"
       }
     ],
-    "191965db": [
+    "f98b4ec4": [
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "最新",
         "typeColor": "#e84040",
         "isLatest": true,
-        "title": "一组数据感知中国经济发展活力",
-        "detail": "一组数据感知中国经济发展活力"
+        "title": "惠民红利激活年末消费市场",
+        "detail": "惠民红利激活年末消费市场"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "进展",
         "typeColor": "#f07030",
         "isLatest": false,
-        "title": "浓眉勇士",
-        "detail": "浓眉勇士"
+        "title": "中美日韩APP下载量排名变化",
+        "detail": "中美日韩APP下载量排名变化"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "声明",
         "typeColor": "#4080e0",
         "isLatest": false,
-        "title": "内娱拍不出的上位感AI短剧给了",
-        "detail": "内娱拍不出的上位感AI短剧给了"
+        "title": "你能接受参加火锅婚宴吗",
+        "detail": "你能接受参加火锅婚宴吗"
       },
       {
-        "time": "07:24",
+        "time": "13:57",
         "timeLabel": "今日",
         "type": "背景",
         "typeColor": "#8a8794",
         "isLatest": false,
-        "title": "谭秦东曾说当年是被校友举报",
-        "detail": "谭秦东曾说当年是被校友举报"
+        "title": "多国提醒民众备现金",
+        "detail": "多国提醒民众备现金"
       }
     ]
   }
